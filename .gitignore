@@ -229,7 +229,6 @@ temp
 
 tmp
 
-datasets/
 
 lora_adapters/
 *.safetensors
